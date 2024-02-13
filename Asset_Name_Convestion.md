@@ -156,15 +156,15 @@ All meshes in 3ds Max are lowercase to differentiate them from their FBX export.
 | Asset Type              | Prefix     | Suffix     | Notes                          |
 | ----------------------- | ---------- | ---------- |--------------------------------|
 | Texture                 | T_         |            |                                |
-| Texture (Diffuse/Albedo/Base Color)| T_ | _D      |                                |
-| Texture (Normal)        | T_         | _N         |                                |
-| Texture (Roughness)     | T_         | _R         |                                |
-| Texture (Alpha/Opacity) | T_         | _A         |                                |
-| Texture (Ambient Occlusion) | T_     | _AO      |                                |
-| Texture (Bump)          | T_         | _B         |                                |
-| Texture (Emissive)      | T_         | _E         |                                |
-| Texture (Mask)          | T_         | _M         |                                |
-| Texture (Specular)      | T_         | _S         |                                |
+| Texture (Diffuse/Albedo/Base Color)| T_ | Diffuse      |                                |
+| Texture (Normal)        | T_         | Normal         |                                |
+| Texture (Roughness)     | T_         | Roughness         |                                |
+| Texture (Alpha/Opacity) | T_         | Alpha         |                                |
+| Texture (Ambient Occlusion) | T_     | AmbientOcclusion      |                                |
+| Texture (Bump)          | T_         | Bump         |                                |
+| Texture (Emissive)      | T_         | Emissive         |                                |
+| Texture (Mask)          | T_         | Mask         |                                |
+| Texture (Specular)      | T_         | Specular         |                                |
 | Texture (Packed)        | T_         | _*         | See notes below about packing  |
 | Texture Cube            | TC_       |            |                                |
 | Media Texture           | MT_       |            |                                |
