@@ -1,0 +1,1 @@
+[Artist Cheat sheet](https://github.com/yairme/CoinFlipper/wiki/Artist_cheat_sheet)
