@@ -21,7 +21,7 @@ With this we will make the sprint reviews presentations.
 This used for art assets and documentation.
 
 ## Trello
-This is used for planning and daily scrum. [project board](https://trello.com/b/KQocHShR/project-voodoo)
+This is used for planning and daily scrum. [project board](https://trello.com/b/6uZHoOwq/sprint-1)
 
 ## Spotify
 We like music, so we have a playlist toghter we listin during our exames.
@@ -38,6 +38,3 @@ We use this to texture our models.
 This is used for [style guild](https://miro.com/app/board/uXjVNuSanqo=/).
 
 # Dev software
-
-## Rider
-We write our code using Rider.
