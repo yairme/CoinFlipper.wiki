@@ -45,6 +45,7 @@ Depending on how your asset variants are made, you can chain together variant na
 | Texture (Diffuse/Albedo) | T_Calvin_D      |
 | Texture (Normal)         | T_Calvin_N      |
 | Texture (Evil Diffuse)   | T_Calvin_Evil_D |
+| Shader                   | S_Calvin        |
 
 ##### Prop
 
